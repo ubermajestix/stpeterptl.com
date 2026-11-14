@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposed PTL Bylaws: What's Changing</title>
+<meta name="description" content="A plain-language look at the St. Peter PTL's proposed Bylaws: why we're changing them, what's different, and the full text of the current and proposed documents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#812423;
+    --red-deep:#5C1918;
+    --red-wash:#F6EEED;
+    --ink:#241D1C;
+    --slate:#6B5F5D;
+    --paper:#F7F4F2;
+    --card:#FFFFFF;
+    --rule:#E5DCD9;
+    --display:"Titan One","Montserrat",system-ui,sans-serif;
+    --body:"Proxima Nova","Montserrat",system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--body);font-size:17px;line-height:1.65;
+  }
+  .wrap{max-width:64rem;margin:0 auto;padding:0 1.5rem}
+
+  a{color:var(--red);text-decoration-color:rgba(129,36,35,.4);text-underline-offset:3px}
+  a:hover{color:var(--red-deep)}
+  a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
+
+  h2{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,3.4vw,1.95rem);line-height:1.15;margin:0 0 1.1rem;color:var(--red)}
+  h3{font-family:var(--display);font-weight:400;font-size:1.15rem;margin:2rem 0 .6rem;color:var(--ink)}
+  h4{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin:1.4rem 0 .4rem}
+  p{margin:0 0 1.1rem;max-width:42rem}
+  section{padding:3rem 0;border-top:1px solid var(--rule)}
+
+  /* masthead */
+  header.masthead{background:var(--red);color:#fff}
+  .masthead .wrap{padding-top:3.5rem;padding-bottom:3rem}
+  .eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.75);margin:0 0 1.1rem}
+  h1{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.02;
+    letter-spacing:-.005em;margin:0 0 1.1rem;color:#fff;max-width:20em;
+  }
+  .standfirst{font-size:clamp(1.05rem,2.2vw,1.25rem);line-height:1.55;color:rgba(255,255,255,.9);max-width:42rem;margin:0;font-weight:400}
+
+  /* quick links */
+  .quicklinks{background:var(--red-deep);padding:.85rem 0}
+  .quicklinks .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.75rem}
+  .quicklinks a{color:#F4E6E5;font-size:.9rem;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:1px}
+  .quicklinks a:hover{color:#fff;border-bottom-color:#fff}
+  .quicklinks a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+  /* lists */
+  ul.plain{list-style:none;padding:0;margin:0 0 1.1rem;max-width:42rem}
+  ul.plain li{padding:.6rem 0 .6rem 1.4rem;position:relative;border-bottom:1px solid var(--rule)}
+  ul.plain li:last-child{border-bottom:0}
+  ul.plain li::before{content:"";position:absolute;left:0;top:1.25rem;width:.42rem;height:.42rem;background:var(--red);border-radius:50%}
+  ul.plain li strong{font-weight:700}
+
+  /* callout (what happens next) */
+  .callout{background:var(--red-wash);border:1px solid var(--rule);border-top:4px solid var(--red);border-radius:4px;padding:1.5rem 1.6rem;margin-top:1.5rem}
+  .callout p:last-child{margin-bottom:0}
+
+  /* tabs */
+  .tabs{position:sticky;top:0;z-index:5;background:var(--paper);padding:1rem 0;margin:1.5rem 0 0;border-bottom:1px solid var(--rule);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+  .tabs button{font:inherit;font-family:var(--body);font-weight:700;font-size:.92rem;padding:.55rem 1.2rem;border-radius:999px;border:1px solid var(--red);background:#fff;color:var(--red);cursor:pointer}
+  .tabs button:hover{background:var(--red-wash)}
+  .tabs button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+  .tabs button[aria-selected="true"]:hover{background:var(--red-deep)}
+  .tabs .hint{color:var(--slate);font-size:.88rem;margin-left:auto}
+  .view{display:none}
+  .view.active{display:block}
+
+  /* document */
+  .doc{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:2rem 2.2rem;margin-top:1.5rem}
+  .doc h2.docpart{font-size:1.3rem;color:var(--red);margin:1.75rem 0 .6rem;text-align:center;font-family:var(--display);font-weight:400}
+  .doc h2.docpart:first-child{margin-top:0}
+  .article h3{color:var(--red)}
+  .article p,.article ul{max-width:none}
+  .article ul{margin:0 0 1.1rem;padding-left:1.4rem}
+  .article ul li{margin:.3rem 0}
+
+  /* what's changing note */
+  .whatschanged{background:var(--red-wash);border-left:4px solid var(--red);border-radius:0 4px 4px 0;padding:.9rem 1.2rem;margin:.6rem 0 1.2rem;max-width:none}
+  .whatschanged .wc-label{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--red);margin:0 0 .4rem}
+  .whatschanged .wc-rep{font-size:.85rem;color:var(--slate);margin:0 0 .5rem}
+  .whatschanged ul{margin:0;padding-left:1.2rem;font-size:.92rem}
+  .whatschanged ul li{margin:.25rem 0}
+
+  .signatures table{width:100%;border-collapse:collapse;margin-top:1.25rem}
+  .signatures td{padding:2rem .5rem .3rem 0;border-bottom:1px solid var(--ink);font-size:.85rem;color:var(--slate);vertical-align:bottom}
+  .signatures td:last-child{width:30%;padding-left:1.5rem}
+
+  .closing{background:var(--red);color:#fff;border-radius:4px;padding:2.25rem}
+  .closing p{font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,2.6vw,1.5rem);line-height:1.35;margin:0;max-width:36rem;color:#fff}
+
+  footer{border-top:1px solid var(--rule);background:var(--card);padding:2.25rem 0 3rem;font-size:.9rem;color:var(--slate)}
+  footer p{margin:0 0 .45rem;max-width:46rem}
+  footer .flinks{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin-bottom:1.25rem}
+
+  @media (max-width:46rem){
+    .doc{padding:1.5rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">St. Peter PTL &middot; Lodi, California</p>
+    <h1>Proposed PTL Bylaws</h1>
+    <p class="standfirst">A plain-language look at what's changing, why, and what happens next. Draft for member review, November 2026.</p>
+  </div>
+</header>
+
+<nav class="quicklinks" aria-label="Quick links">
+  <div class="wrap">
+    <a href="index.html">&larr; Back to stpeterptl.com</a>
+    <a href="#why">Why we're doing this</a>
+    <a href="#summary">Summary of changes</a>
+    <a href="#next">What happens next</a>
+    <a href="#docs">Read the bylaws</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <section id="why" style="border-top:0;padding-top:2.5rem">
+    <h2>Why we're doing this</h2>
+    <p>The PTL's current Constitution and Bylaws were approved in 2024. They are two separate documents that repeat each other in places and contradict each other in others, and several rules no longer match how the PTL actually runs.</p>
+    <p>This draft combines them into one set of Bylaws. The goal is to make the PTL easier to manage and to make the Bylaws reflect how the group works today. The PTL's mission, purpose, and relationship with the school stay the same.</p>
+  </section>
+
+  <section id="summary">
+    <h2>Summary of changes</h2>
+    <ul class="plain">
+      <li><strong>One document.</strong> The Constitution and Bylaws are combined into 11 articles. Duplicate and conflicting sections are removed.</li>
+      <li><strong>Clear terms.</strong> "Officers," "Executive Board," and "Advisors" are defined once and used the same way throughout.</li>
+      <li><strong>One monthly meeting.</strong> Replaces separate general and board meetings. Usually the second Tuesday; the President may move it around school breaks.</li>
+      <li><strong>Voting and quorum.</strong> Member households (one vote each), Executive Board members, and the two rotating teachers vote. Quorum is a majority of the Executive Board, including two Officers.</li>
+      <li><strong>Elections.</strong> Held in person at the May meeting. Two-year staggered terms. Term limits with an exception when no one else steps up.</li>
+      <li><strong>Vacancies and removal.</strong> Officers stay in office until successors are elected. Clear steps for filling vacancies and removing a board member.</li>
+      <li><strong>Money.</strong> Approved payment platforms only, with no personal Venmo or PayPal. Cash is counted by the Treasurer and another Officer. Payments over $1,000 need two Officers' approval. The balance cap rises from $30,000 to $100,000.</li>
+      <li><strong>Minutes.</strong> The Secretary's written minutes are approved at the next meeting and posted on the PTL website.</li>
+      <li><strong>Roles.</strong> Event Chairs for each major event replace the Events Director. Members-at-Large take on roles assigned by the Officers.</li>
+      <li><strong>Amendments.</strong> One process: PTL vote, then School Board, then the Mission Ministry Council.</li>
+    </ul>
+  </section>
+
+  <section id="next">
+    <h2>What happens next</h2>
+    <div class="callout">
+      <p>This draft will be read at the PTL meeting on Tuesday, November 17, 2026. Under the amendment process, members vote on it at the following meeting. If approved, it goes to the School Board and then to the Mission Ministry Council for final approval. Please bring questions to the meeting or contact any PTL Officer.</p>
+    </div>
+  </section>
+
+  <section id="docs">
+    <h2>Read the bylaws</h2>
+    <p>Toggle between the proposed Bylaws and the current Constitution and Bylaws they replace. Each article in the proposed Bylaws opens with a short note on what's changing and which current sections it replaces.</p>
+
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-v="new">Proposed bylaws</button>
+      <button role="tab" aria-selected="false" data-v="old">Current bylaws</button>
+      <span class="hint" id="hint">The full proposed Bylaws</span>
+    </nav>
+
+    <div class="view active" id="v-new"><div class="doc">
+      <h2 class="docpart">St. Peter Lutheran School Parent-Teacher League (PTL) Bylaws</h2>
+
+      <section class="article">
+        <h3>Article 1. Name and Mission</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article I. Name; Constitution Article II. Mission</p>
+          <ul><li>Wording tightened. The purpose, mission, and six goals are unchanged.</li><li>The 501(c)(3) language is kept as written.</li></ul>
+        </div>
+        <p>1. <strong>Name.</strong> The name of this organization is the St. Peter Lutheran Parent-Teacher League (PTL).</p>
+        <p>2. <strong>Purpose.</strong> The PTL promotes and supports Christian education, particularly at St. Peter Lutheran School. The PTL is organized exclusively for religious and educational purposes under section 501(c)(3) of the Internal Revenue Code, or the corresponding section of any future federal tax code.</p>
+        <p>3. <strong>Relationship to the school.</strong> The PTL keeps the mission statements of St. Peter Lutheran School and Church in mind in all its work. The Principal attends PTL meetings as an advisor, and the President attends School Board meetings. The PTL is accountable to the St. Peter School Board for all its activities.</p>
+        <p>4. <strong>Goals.</strong> To carry out its purpose, the PTL seeks to:</p>
+        <ul><li>Help parents and teachers live by example in our faith and love of Jesus as Lord and Savior, and help students be good stewards of the talents and skills God has given them.</li><li>Serve as a link between parents, teachers, and the Principal by gathering ideas for programs and projects.</li><li>Increase awareness of the school's academics, curriculum, and policies.</li><li>Raise funds for purposes agreed on by the PTL and approved by the School Board.</li><li>Bring together students, parents, teachers, and the congregation, and promote good morale, school spirit, and unity.</li><li>Support the faculty and administration by setting goals and presenting them to the School Board each February for the coming year.</li></ul>
+      </section>
+
+      <section class="article">
+        <h3>Article 2. Membership</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article III. General Membership</p>
+          <ul><li>No change in meaning.</li></ul>
+        </div>
+        <p>Parents and guardians of students attending St. Peter Lutheran School are members of the PTL and have voting rights. Each household has one vote.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 3. Executive Board</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article IV. Executive Board; Constitution Article VII. Meetings: B. Executive Board Meetings; Bylaws Article II. Duties: D. Executive Board</p>
+          <ul><li>Defines Officers, Executive Board, and Advisors once, so the same terms mean the same thing everywhere.</li><li>Event Chairs replace the Events Director.</li><li>The church-member rule for Officers moves to the Elections article.</li></ul>
+        </div>
+        <p>1. <strong>Officers.</strong> The Officers are the President, Vice President, Secretary, and Treasurer. Officers are elected by the members.</p>
+        <p>2. <strong>Appointed chairs.</strong> The appointed chairs are the Communications Chair, Literacy Chair, Preschool Parent Liaison, and Event Chairs. They are appointed by the Officers.</p>
+        <p>3. <strong>Members-at-Large.</strong> The Officers appoint three to six Members-at-Large.</p>
+        <p>4. <strong>Executive Board.</strong> The Executive Board is made up of the Officers, the appointed chairs, and the Members-at-Large. All Executive Board members vote.</p>
+        <p>5. <strong>Advisors.</strong> The Pastor, the Principal, and a member of the School Board advise the Executive Board. Advisors attend meetings but do not vote.</p>
+        <p>6. <strong>Planning.</strong> The Executive Board prepares short and long-range plans to carry out the PTL's calendar, budget, and mission.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 4. Elections and Terms</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Bylaws Article I. Election of Officers; Constitution Article IV. Executive Board</p>
+          <ul><li>Elections are held in person at the May meeting instead of by paper ballots sent home with each student.</li><li>Officers serve two-year terms, staggered so the whole board does not turn over at once. The old text said both two-year and one-year terms.</li><li>No one on the nominating committee may be a nominee.</li><li>Term limit of two consecutive terms in the same office, unless no other qualified nominee comes forward.</li><li>All nominees are reviewed with the Pastor and the Principal.</li></ul>
+        </div>
+        <p>1. <strong>Nominating committee.</strong> At the March meeting the Executive Board forms a nominating committee of the Principal, two Officers, and up to two members. The Officers on the committee are those not up for election that year, or an outgoing Officer who has chosen not to run again. No one on the committee may be a nominee.</p>
+        <p>2. <strong>Nominations.</strong> The committee presents its nominees for Officer at the April meeting, where members may also make nominations from the floor. Nominations close at the end of the April meeting. All nominees are reviewed with the Pastor and the Principal before the election.</p>
+        <p>3. <strong>Eligibility.</strong> At least two Officers must be communicant members of St. Peter Lutheran Church. A nominee for President must have served at least one year on the Executive Board.</p>
+        <p>4. <strong>Election.</strong> Officers are elected at the May meeting by members present, one vote per household. A contested office is decided by written ballot; an uncontested office may be decided by voice vote. The Principal and one witness count written ballots. A majority of votes cast elects.</p>
+        <p>5. <strong>Terms.</strong> Officers serve two-year terms beginning July 1. Terms are staggered: the President and Treasurer are elected in odd-numbered years, and the Vice President and Secretary in even-numbered years.</p>
+        <p>6. <strong>Term limits.</strong> No Officer may serve more than two consecutive terms in the same office, unless no other qualified nominee comes forward. An Officer who reaches the limit may run for a different office. Completing part of another Officer's term does not count as a term.</p>
+        <p>7. <strong>Installation.</strong> New Officers are installed at the last meeting of the school year.</p>
+        <p>8. <strong>Appointed positions.</strong> Before July 1, the Officers appoint the appointed chairs and Members-at-Large, each for a one-year term.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 5. Duties</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Bylaws Article II. Duties: A. Executive Officers; Bylaws Article II. Duties: B. PTL Appointed Chairs; Bylaws Article II. Duties: C. Members-at-Large</p>
+          <ul><li>Secretary: written minutes are approved at the next meeting and posted on the PTL website. The 14-day typed and signed copies are dropped.</li><li>President: shares a copy or summary of the minutes with the School Board.</li><li>Treasurer: payments over $1,000 need approval from two Officers (email is fine). Was two signatures over $500, checks only.</li><li>Treasurer: keeps bank and payment platform access current and makes sure annual tax filings are done.</li><li>Event Chairs (one per major event) replace the Events Director. The Book Fair is no longer tied to Scholastic.</li><li>Members-at-Large take on roles or projects assigned by the Officers.</li></ul>
+        </div>
+        <h4>Officers</h4>
+        <p>1. <strong>President.</strong> Presides at all meetings and sets the agenda with input from the Executive Board. With the Principal, prepares the calendar of PTL events and the budget for the next school year and presents them to the School Board for approval. With the other Officers, selects the appointed chairs for the next year. Serves as an ex officio member of all committees, supervises PTL activities, and represents the PTL at School Board meetings. Shares a copy or summary of the minutes with the School Board at or before its next meeting.</p>
+        <p>2. <strong>Vice President.</strong> Assists the President, and performs the President's duties when the President is absent or asks. Represents the PTL at School Board meetings when the President cannot attend.</p>
+        <p>3. <strong>Secretary.</strong> Keeps written minutes of each meeting, including attendance and all votes. Minutes are approved at the next PTL meeting and then posted on the PTL website. Keeps current copies of all PTL documents, including these Bylaws. Original documents are kept in a place designated for the PTL on the St. Peter Lutheran School campus.</p>
+        <p>4. <strong>Treasurer.</strong></p>
+        <ul><li>Receives all PTL money and deposits it in the PTL's bank account. Manages the PTL's approved payment platforms and controls cash at events, as set out in the Finances article.</li><li>Pays bills as approved by the Executive Board or the approved budget. Checks may be signed by the Treasurer or the President. Any payment over $1,000, by check or electronically, must be approved by two Officers before it is made. Approval may be given in writing, including by email.</li><li>Reconciles all accounts, gives a financial report at each meeting, and gives a full report at the end of the fiscal year.</li><li>Keeps bank signature cards and payment platform access current when Officers change.</li><li>Makes sure the PTL's annual IRS and California filings are completed on time.</li><li>Keeps all receipts, bank statements, and financial records.</li></ul>
+        <h4>Appointed chairs</h4>
+        <p>5. <strong>Communications Chair.</strong> Handles all PTL communication with the St. Peter School community, including school and church newsletters, PTL social media, and flyers sent home with students. Works with the President, Event Chairs, Classroom Parents, and school administration to keep PTL communication accurate.</p>
+        <p>6. <strong>Literacy Chair.</strong> Oversees the Book Fair with the PTL's book fair provider, Accelerated Reader parties, and student reading awards. Works with the librarian on library needs and events.</p>
+        <p>7. <strong>Preschool Parent Liaison.</strong> Coordinates PTL activities, communication, and events with preschool families, and serves as the link between the PTL and the preschool.</p>
+        <p>8. <strong>Event Chairs.</strong> One chair or co-chairs for each major event, generally one each in fall, winter, and spring. Each Event Chair recruits volunteers for their event, works with the President and Treasurer on its budget, and works with the Communications Chair to get information out on time.</p>
+        <h4>Members-at-Large</h4>
+        <p>9. <strong>Members-at-Large.</strong> Attend Executive Board meetings and take on roles or projects assigned by the Officers. Each serves a one-year term.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 6. Vacancies and Removal</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Bylaws Article III. Vacancies; Bylaws Article IV. Removal from Office; Constitution Article VII. Meetings: B. Executive Board Meetings</p>
+          <ul><li>New: Officers stay in office until their successors are elected, so a missed election does not leave seats empty.</li><li>Vacancies are filled by majority vote of members present at the next meeting.</li><li>The Executive Board may remove a board member by majority vote, including for missing three meetings in a row.</li><li>Members may remove one or more Officers by majority vote with seven days' notice. Was two-thirds.</li></ul>
+        </div>
+        <p>1. <strong>Holdover.</strong> Officers serve until their successors are elected. If an election is missed, the Officers stay in office and the election is held at the next regular meeting.</p>
+        <p>2. <strong>Vacancies.</strong> If the President's office becomes vacant, the Vice President becomes President. Any other vacant office is filled by election at the next regular meeting by majority vote of members present. The vacancy is announced in that meeting's notice. The new Officer serves the rest of the term.</p>
+        <p>3. <strong>Removal by the Executive Board.</strong> The Executive Board may remove any Officer, chair, or Member-at-Large by majority vote of the board, not counting the person being removed. An Executive Board member who misses three regular meetings in a row without notifying the President may be removed this way.</p>
+        <p>4. <strong>Removal by the members.</strong> Members may remove one or more Officers by majority vote of members present at a regular or special meeting. The motion must be announced in the meeting notice at least seven days before. If all Officers are removed, members present elect interim Officers at the same meeting to serve until a regular election.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 7. Committees</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article V. Committees</p>
+          <ul><li>No change in meaning.</li></ul>
+        </div>
+        <p>The Executive Board may form committees as needed. Committees may include members and Executive Board members. Each committee has a chair appointed by the Executive Board and reports to the Executive Board as requested. The President is an ex officio member of all committees.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 8. Meetings</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article VI. Teacher Participation; Constitution Article VII. Meetings: A. General Meetings; Constitution Article VII. Meetings: B. Executive Board Meetings; Constitution Article VII. Meetings: C. Special Meetings; Constitution Article IX. Quorum</p>
+          <ul><li>One monthly PTL meeting replaces separate general and board meetings. It is usually the second Tuesday, and the President may move it around school breaks.</li><li>Voting: member households (one vote each), Executive Board members, and the two rotating teachers.</li><li>Quorum: a majority of the Executive Board, including at least two Officers. The old rule could not be applied as written.</li><li>The conflicting second special-meetings rule (8 days' notice) is removed. The 10-day rule stays.</li><li>Robert's Rules still apply. The requirement to keep a printed manual is dropped.</li></ul>
+        </div>
+        <p>1. <strong>Monthly meeting.</strong> The PTL holds one meeting each month during the school year, typically on the second Tuesday. The President may move a meeting as needed to work around school breaks. Meetings are open to all members.</p>
+        <p>2. <strong>Notice.</strong> The Secretary notifies members of each meeting by email at least one week before.</p>
+        <p>3. <strong>Voting.</strong> Motions are decided by majority vote of those present who are eligible to vote: member households (one vote each), Executive Board members, and two teachers who attend each month on a rotating basis. Other school staff and School Board members do not vote.</p>
+        <p>4. <strong>Quorum.</strong> A quorum is a majority of the Executive Board, including at least two Officers. No votes may be taken without a quorum.</p>
+        <p>5. <strong>Special meetings.</strong> Special meetings may be called by the President, any two members of the Executive Board, or five members by written request to the Secretary. Notice of a special meeting is sent to members at least 10 days before, by email, flyer, or phone. Special meetings called by the Executive Board may be closed to the public, but minutes must be shared within 72 hours.</p>
+        <p>6. <strong>Rules of order.</strong> Robert's Rules of Order govern meetings in all cases not covered by these Bylaws.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 9. Finances</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article VIII. Funds; Bylaws Article IV. Budget</p>
+          <ul><li>New: PTL money may only be collected through approved payment platforms managed by the Treasurer. Personal accounts and apps (Venmo, PayPal, Zelle, Cash App) are not allowed.</li><li>New: cash at events is counted out and in by the Treasurer and one other Officer, then sealed in a bank bag and deposited.</li><li>The year-end balance cap rises from $30,000 to $100,000.</li></ul>
+        </div>
+        <p>1. <strong>Use of funds.</strong> No part of the PTL's net earnings may be distributed to any member or private individual. All income is used only to carry out the PTL's purpose.</p>
+        <p>2. <strong>Fiscal year.</strong> The fiscal year runs from July 1 to June 30.</p>
+        <p>3. <strong>Budget.</strong> Each May the Principal and the Executive Board prepare the budget for the next fiscal year. The School Board approves it in June. Requests for funds not in the approved budget may be approved by majority vote at a regular meeting.</p>
+        <p>4. <strong>Collecting money.</strong> All PTL money is collected only through payment platforms approved by the Executive Board and managed by the Treasurer. Collecting PTL money through personal accounts or apps (such as Venmo, PayPal, Zelle, or Cash App) is strictly prohibited.</p>
+        <p>5. <strong>Cash.</strong> Cash at events is controlled by the Treasurer. Cash boxes are counted out before the event and counted in after it by the Treasurer and one other Officer, who both sign the count. Cash is then sealed in a bank bag and deposited promptly.</p>
+        <p>6. <strong>Balance cap.</strong> The PTL's total bank balance on June 30 may not exceed $100,000. Any amount over the cap is spent or donated for purposes that support the PTL's mission, as decided by vote at a regular meeting.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 10. Dissolution</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Constitution Article X. Dissolution; Bylaws Article V. Dissolution</p>
+          <ul><li>Unchanged. Now stated once instead of twice.</li></ul>
+        </div>
+        <p>If the PTL is dissolved, any assets on hand become the property of St. Peter Lutheran Church of Lodi, California.</p>
+      </section>
+
+      <section class="article">
+        <h3>Article 11. Amendments</h3>
+        <div class="whatschanged">
+          <p class="wc-label">What's changing</p>
+          <p class="wc-rep">Replaces: Bylaws Article VI. Amendments; Constitution Article VII. Meetings: B. Executive Board Meetings</p>
+          <ul><li>One amendment process instead of two conflicting ones: PTL vote (two-thirds), then the School Board, then the MMC.</li></ul>
+        </div>
+        <p>1. <strong>Notice.</strong> A proposed amendment is read at a regular meeting, and the Secretary sends it to all members in writing or by email before the next meeting.</p>
+        <p>2. <strong>PTL vote.</strong> The amendment is voted on at the next regular or special meeting. It passes with a two-thirds vote of members present, if a quorum is present.</p>
+        <p>3. <strong>Approval.</strong> An amendment approved by the PTL goes to the School Board for approval, and then to the Mission Ministry Council (MMC) for final approval.</p>
+        <p>4. <strong>Effective date.</strong> The amendment takes effect once signed by the PTL President and Vice President, the School Board President, and one member of the MMC.</p>
+      </section>
+
+      <section class="article signatures">
+        <p>This document has been approved by the Parent-Teacher League, the St. Peter Lutheran School Board, and the Mission Ministry Council (MMC), and becomes official upon the signatures below.</p>
+        <table><tr><td>PTL President</td><td>Date</td></tr><tr><td>PTL Vice President</td><td>Date</td></tr><tr><td>School Board President</td><td>Date</td></tr><tr><td>MMC Member</td><td>Date</td></tr></table>
+      </section>
+    </div></div>
+
+    <div class="view" id="v-old"><div class="doc">
+      <h2 class="docpart">Parent-Teacher League Constitution</h2>
+      <section class="article"><h3>Article I. Name</h3><p>The NAME of the organization shall be St. Peter Lutheran Parent-Teacher League (PTL).</p></section>
+      <section class="article"><h3>Article II. Mission</h3><p>The specific and primary purpose of this organization shall be to promote and support the cause of Christian Education in its various phases, particularly as it pertains to the Christian Day School at St. Peter Lutheran Church. This organization should always keep in mind the mission statements of St. Peter Lutheran School and Church when conducting its business. The PTL should work closely with the St. Peter School Principal by inclusion at the monthly PTL meetings and using the principal as a sounding board. The PTL should also have a close working relationship with the St. Peter School Board; this will occur by the PTL President attending monthly school board meetings. The PTL is accountable to the St. Peter School Board for all its activities. The organization is organized exclusively for religious and educational, purposes under section 501(c)(3) of the Internal Revenue Code, or corresponding section of any future federal tax code.</p>
+      <p>To achieve this purpose, the League shall seek to:</p>
+      <ul><li>1. Help the parents and teachers to live by example in our faith and love of Jesus as Lord and Savior and to enable students to be the best possible stewards of the talents and skills that God has given them.</li><li>2. Function as a liaison between parents, teachers, and principal by soliciting program and project ideas.</li><li>3. Increase awareness of school academics, curriculum, and the school's (policies).</li><li>4. Raise funds for special purposes as agreed upon by the Parent-Teacher League members with approval of the St. Peter School Board.</li><li>5. Encourage and sponsor the socialization of the children, parents, teachers, and congregation through its activities. Promote good morale, school spirit and school unity.</li><li>6. Find ways to serve and support the school's faculty and administration through setting goals and presenting to the School Board annually in February for the upcoming year.</li></ul></section>
+      <section class="article"><h3>Article III. General Membership</h3><p>Any parents and/or guardians of students attending St. Peter Lutheran School shall be considered members and have voting rights. Members have one vote per household.</p></section>
+      <section class="article"><h3>Article IV. Executive Board</h3><p>The elected officers of this organization shall be a President, Vice President, Secretary, and Treasurer. PTL-appointed chairs shall be the Events Director, Preschool Liaison, Literacy Chair, and Communications Chair. There shall be at least three (3) but no more than six (6) appointed Members-at-Large. These officers shall constitute the Executive Board. A minimum of two elected officers must be communicant members of St. Peter Lutheran Church-Lodi during any given term. The Pastor or Deacon of the congregation, the principal of the school, and School Board members shall serve as advisory members to the board.</p></section>
+      <section class="article"><h3>Article V. Committees</h3><p>Committees may consist of general members and board members with the President acting as an ex officio member of all committees. Each committee shall have a chair, who will be appointed by the PTL board. They are responsible for reporting as requested to the Executive Board.</p></section>
+      <section class="article"><h3>Article VI. Teacher Participation</h3><p>Each month two teachers (on a rotating basis) will attend the monthly PTL meeting and have voting rights.</p></section>
+      <section class="article"><h3>Article VII. Meetings: A. General Meetings</h3><p>1) General meetings of the organization shall be held on the same day and time each month as designed in the calendar prepared by the Executive Board and Principal and approved by the School Board. The active year shall extend from July to the end of May. A minimum of four (4) meetings per year is recommended.</p>
+      <p>2) Current School Board members and staff present at PTL meetings can't vote as this is seen as a conflict of interest.</p>
+      <p>3) The calendar will include but shall not be limited to the Harvest Festival, Teacher Appreciation Week, and an Annual Fundraiser.</p>
+      <p>4) The secretary will notify the members of the meeting via email one week prior to the meeting.</p></section>
+      <section class="article"><h3>Article VII. Meetings: B. Executive Board Meetings</h3><p>1) Board meetings shall be held on the second Tuesday of each month. (unless otherwise agreed upon by the majority of the Board members).</p>
+      <p>2) The Executive Board shall consist of the elected officers, the appointed officers, and the Members-at-Large. The Principal, Pastor(s), and a member of the School Board shall be advisory members of the board.</p>
+      <p>3) The general and executive meetings shall be governed by parliamentary law as expressed in Robert's Rules of Order. The PTL shall keep a "Roberts Rule of Order manual that will be used by the President in office.</p>
+      <p>4) Special meetings may be held when requested by at least half of the elected officers or called by the School Board. Eight days will be required to notify the membership.</p>
+      <p>5) This constitution or any of its by-laws may be amended by a two-thirds 2/3 majority vote and only if a quorum of members is present at the executive board meeting after the Amendment has been submitted and read at a previous meeting.</p>
+      <p>6) Attendance at the Executive Board meetings is required to fulfill your commitment as a board member. Failure to do so may result in removal from the Executive Board and their position.</p></section>
+      <section class="article"><h3>Article VII. Meetings: C. Special Meetings</h3><p>Special meetings may be called by the President, any two members of the executive board, or five general members submitting a written request to the secretary. Notice of the special meeting shall be sent to the members at least 10 days prior to the meeting, by email, flyer, or phone call.</p>
+      <p>1. Special meetings called by the executive board may be closed to the public but minutes must be presented within seventy-two (72) hours.</p></section>
+      <section class="article"><h3>Article VIII. Funds</h3><p>No part of the net earnings of the organization shall be distributed to any private member or individual. All income of the organization shall be used exclusively in the furtherance of the purpose of this organization as described in the objective.</p></section>
+      <section class="article"><h3>Article IX. Quorum</h3><p>To Constitute a Quorum two-thirds 2/3 of the board members must be present at any regular meeting, of which one-half of the Executive Board must also be present.</p></section>
+      <section class="article"><h3>Article X. Dissolution</h3><p>If at any given time this organization shall be dissolved any assets on hand shall become the property of St. Peter Lutheran Church of Lodi, California.</p></section>
+      <h2 class="docpart">Parent-Teacher League By-Laws</h2>
+      <section class="article"><h3>Article I. Election of Officers</h3><p>Nominations for all Board Members shall be made by a nominating committee, which consists of 2 of the outgoing officers, the principal, and up to 2 PTL members and reviewed by the St. Peter Pastor. The committee will meet in March. The committee shall present its nominations at the April Board meeting for approval by the PTL Board.</p>
+      <p>The election of board members shall be elected annually by PTL members in good standing.</p>
+      <p>The election will be held the first week of May through a written ballot sent home with each student. Each ballot will need to be returned one week later, ballots will be counted by the Principal in the presence of a witness. Nominations may also be made from the floor at the second to last meeting of the year. Election shall be by a majority vote of those who voted. Installation will occur at the last PTL board meeting of the year.</p>
+      <p>The term of office shall be for 2 years with one-half (1/2) of the board members being elected each year. No board member may serve more than two consecutive terms in the same office unless an officer is voted in by a two-thirds vote of the present members excluding current school board members and staff.</p>
+      <p>Election of officers shall be chosen annually by the newly elected board, except the President. To be elected as President the nominee must have served on the board for at least one year. All officers may serve a maximum of two one-year terms. The elected officers are responsible for appointing the Appointed Officers and the Members-at-Large by consensus, in a regular Executive Board meeting.</p></section>
+      <section class="article"><h3>Article II. Duties: A. Executive Officers</h3><p>1. PRESIDENT. The president shall preside at all meetings of the League and Executive Board, and shall be responsible for the agenda with Executive Board input for those meetings. The president, along with the principal, shall prepare for and present for approval the calendar of League events and the budget, for the next school year, to the School Board. The president and the executive officers will select PTL-appointed chairs for the next year. The president shall be an ex-officio member of all committees and shall have general supervision of League activities. The president will serve as a representative at the school board meetings.</p>
+      <p>2. VICE PRESIDENT. The vice president shall generally assist the president. In the absence of the president, or at the president's request, the vice president shall perform the duties of the president. The vice president shall serve as the PTL representative at School Board meetings as requested by the School Board in the absence of the president.</p>
+      <p>3. SECRETARY. The secretary shall record the minutes and take attendance at the League and Executive Board Meetings. The secretary shall also maintain current and accurate copies of all organizational documents, including the League's Constitution and ByLaws. All original documents will be kept in a place designated for PTL on the St. Peter Lutheran School campus. The secretary should provide the Executive Board and School Board with typed copies of the approved minutes signed by the president and secretary within 14 days. Current approved minutes shall be posted in the school office and on the PTL website.</p>
+      <p>4. TREASURER. The treasurer shall receive all League monies, deposit all funds in a League-approved bank, disburse all funds as directed by the League, reconcile all accounts, and submit a current financial report at each meeting and a comprehensive report at the end of the fiscal year (July 1 June 30). The treasurer is responsible for updating the League's bank account signature cards. All accounts will require two signatures for disbursing funds over $500. All checks should be signed by the League treasurer and/or president. The treasurer shall preserve all vouchers, receipts, bank statements, and canceled checks.</p></section>
+      <section class="article"><h3>Article II. Duties: B. PTL Appointed Chairs</h3><p>1. COMMUNICATIONS CHAIR. This person shall be responsible for all communications with the St. Peter School community, including (but not limited to) announcements in the school's newsletter, the church's newsletter, the League's social media channels, and any posters/flyers that need to go home with students regarding any League business or activities. The communications chair will work closely with the President, Events Director, Classroom Parents, and school administration regarding the accuracy of all communications of the League.</p>
+      <p>2. LITERACY CHAIR. The literacy chair shall oversee the implementation of the Book Fair, coordination of the Accelerated Reader parties, and student awards. The literacy chair will coordinate with the librarian for general library needs, events, and book orders through Scholastic.</p>
+      <p>3. PRESCHOOL PARENT LIAISON. The preschool parent liaison shall be responsible for coordinating PTL activities, communication, and events with preschool parents. The preschool parent will also assist with communication and flyer distribution and general outreach to preschool families. They will serve as a liaison between the PTL and the preschool.</p>
+      <p>4. EVENTS DIRECTOR. The events director shall oversee along with the president, all school events and fundraisers. The events director shall appoint committee chairs for the various events and/or fundraisers. They should also work closely with the Communications Chair to distribute information in a timely manner.</p></section>
+      <section class="article"><h3>Article II. Duties: C. Members-at-Large</h3><p>1. The Members-at-Large shall attend the Executive Board meetings and shall be voting members of the Executive Board. Each Member-at-Large will be responsible to chair or co-chair one of the following calendar events. These members shall promote membership involvement and are appointed by the elected Board members for a one-year term.</p></section>
+      <section class="article"><h3>Article II. Duties: D. Executive Board</h3><p>1. The Executive Board shall prepare short and long-range plans designed to achieve the goals set forth by the Executive Calendar and budget to achieve the purpose of the League.</p></section>
+      <section class="article"><h3>Article III. Vacancies</h3><p>If there is a vacancy in the office of president, the vice president will become the president. At the next regularly scheduled meeting, a new vice president will be elected. If there is a vacancy in any other office, members will fill the vacancy through an election at the next regular meeting.</p>
+      <p>a. If multiple members of the executive board are stepping down the vote shall take place at the last meeting of the school year to ensure enough time is given to acquire nominations.</p></section>
+      <section class="article"><h3>Article IV. Removal from Office</h3><p>Officers can be removed from office at any time, with or without cause, by a two-thirds vote of those present at a regular meeting where previous notice has been given.</p></section>
+      <section class="article"><h3>Article IV. Budget</h3><p>The budget of this organization shall be prepared by the Principal and Executive Board in May of the previous year. The budget shall be approved by the School Board in June.</p>
+      <p>A) Requests for funds may be approved by a vote at a PTL Board meeting.</p>
+      <p>B) The balance in the PTL bank account will not exceed $30,000 at the end of the year.</p>
+      <p>C) All funds in excess of $30,000 will be donated based on the decision of the current year's PTL.</p></section>
+      <section class="article"><h3>Article V. Dissolution</h3><p>If at any given time this organization shall be dissolved any assets on hand shall become the property of St. Peter Lutheran Church of Lodi, California.</p></section>
+      <section class="article"><h3>Article VI. Amendments</h3><p>These bylaws may be amended at any regular or special meeting, provided that previous notice was given in writing at the prior meeting and then sent to all members of the organization by the secretary. Notice may be given via electronic or hard copy. Amendments must be approved by a two-thirds vote of those present at the meeting. The bylaws then must be presented to the School Board and Mission Ministry Council (MMC) for approval. If approval is granted the bylaws shall be signed by the PTL president and vice president, the school board president, and one member of the MMC. The bylaws become official documentation at once all signatures are retained.</p></section>
+      <p style="margin-top:1.5rem;color:var(--slate);font-size:.88rem">Current version approved February and March 2024.</p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="closing">
+      <p>Questions about the proposed Bylaws? Bring them to the November 17 meeting, or reach out to any PTL Officer.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="index.html">&larr; Back to stpeterptl.com</a>
+      <a href="mailto:stpeterlodiptl@gmail.com">stpeterlodiptl@gmail.com</a>
+    </div>
+    <p>St. Peter Parent Teacher League is an independent 501(c)(3) nonprofit corporation in Lodi, California. Contributions are tax-deductible to the extent allowed by law.</p>
+    <p>St. Peter Lutheran School is a separate organization. This page is published and maintained by the PTL.</p>
+    <p>&copy; 2026 St. Peter Parent Teacher League</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="v-"+b.dataset.v));
+  document.getElementById("hint").textContent = b.dataset.v==="new" ? "The full proposed Bylaws" : "The current Constitution and Bylaws (2024)";
+}));
+</script>
+</body>
+</html>
